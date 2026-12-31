@@ -1,0 +1,63 @@
+{
+  "menuName": "AJ's Bar Cocktail Menu",
+  "categories": [
+    { "id": "signature", "label": "Signature Cocktails" },
+    { "id": "zero-proof", "label": "Zero-Proof / Mocktails" }
+  ],
+  "items": [
+    {
+      "id": "pure-bliss",
+      "name": "Pure Bliss",
+      "category": "signature",
+      "ingredients": ["Vodka", "Coffee liqueur", "Baileys Irish Cream", "Chocolate syrup"],
+      "note": "Rich, creamy and dessert in a glass.",
+      "image": "assets/images/drinks/pure-bliss.jpg",
+      "alt": "Chocolate-drizzled creamy cocktail in a rocks glass"
+    },
+    {
+      "id": "darwin-on-the-rocks",
+      "name": "Darwin on the Rocks",
+      "category": "signature",
+      "ingredients": ["Whiskey", "Ginger ale", "Lime juice"],
+      "note": "Bright ginger heat, a squeeze of lime, easy drinking.",
+      "image": "assets/images/drinks/darwin-on-the-rocks.jpg",
+      "alt": "Golden cocktail with mint, lime and passion fruit"
+    },
+    {
+      "id": "something-blue",
+      "name": "Something Blue",
+      "category": "signature",
+      "ingredients": ["Vodka", "Blue Curaçao", "Lemonade", "Lime juice"],
+      "note": "Citrus-bright, tall and vivid blue.",
+      "image": "assets/images/drinks/something-blue.jpg",
+      "alt": "Bright blue cocktail with blueberries, mint and lime"
+    },
+    {
+      "id": "midnight-mischief",
+      "name": "Midnight Mischief",
+      "category": "signature",
+      "ingredients": ["Gin", "Fresh mint", "Lime", "Soda water"],
+      "note": "Cool mint, fresh lime, crisp and refreshing.",
+      "image": "assets/images/drinks/midnight-mischief.jpg",
+      "alt": "Clear sparkling mint and lime cocktail in a tall glass"
+    },
+    {
+      "id": "golden-glow",
+      "name": "Golden Glow",
+      "category": "zero-proof",
+      "ingredients": ["Fresh orange", "Mint", "Lime", "Soda water", "Sugar (optional)"],
+      "note": "Sunny citrus with a soft mint finish.",
+      "image": "assets/images/drinks/golden-glow.jpg",
+      "alt": "Golden tropical mocktail with mint served in a tall glass"
+    },
+    {
+      "id": "favours-choice",
+      "name": "Favour’s Choice",
+      "category": "zero-proof",
+      "ingredients": ["Fresh lime", "Mint", "Sprite or soda water", "Sugar (optional)"],
+      "note": "Zesty, cooling and made to your taste.",
+      "image": "assets/images/drinks/favour-choice.jpg",
+      "alt": "Tropical punch served inside a whole pineapple with a red cocktail umbrella"
+    }
+  ]
+}
