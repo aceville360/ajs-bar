@@ -57,6 +57,19 @@ Each slot is configured in [`assets/content.js`](assets/content.js) → `photoSl
 
 `PHOTO_07` and `PHOTO_11` use different crops of the same garden-bar photograph. Replace either with a dedicated portrait or additional event photo as soon as one is available. The source photos live in the original Downloads folder; the files in `assets/images/` are compressed, sRGB, EXIF-stripped copies.
 
+### Trust strip images
+
+The four "what we bring" cards use dedicated crops and compositions rather than icons alone:
+
+| Image | Made from | Fit |
+| --- | --- | --- |
+| `trust-bars.jpg` | Wedding bar photo `0a513823…` | **Custom mobile bars** — framed white bar with flowers |
+| `trust-glassware.jpg` | Iced mint-and-lime serve `5cdd9296…` | **Glassware & ice** — cold glass, ice, mint and lime |
+| `trust-menu.jpg` | The supplied green menu `64c1b087…`, composed as a full poster on a deep-green field | **Signature menus** — shows every menu item without cutting text |
+| `trust-mixologists.jpg` | Bartender crop from `c4ac61ca…` | **Trained mixologists** — preparation in progress |
+
+These were cropped/composed from the supplied assets; no new AI-generated imagery was created for the trust strip. Edit their `src`/`alt` attributes directly in the trust section of `index.html` if replacements are needed.
+
 ### Logo
 
 - `assets/images/ajs-mark.png` — transparent neon glass emblem, used beside the header wordmark.

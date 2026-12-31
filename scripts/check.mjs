@@ -43,6 +43,9 @@ for (const slot of expectedSlots) {
   check(html.includes(`data-photo-slot="${slot}"`), `index.html uses ${slot}`);
   check(Boolean(config.photoSlots?.[slot]) && exists(config.photoSlots[slot].src), `${slot} file exists`);
 }
+for (const trustImage of ["trust-bars.jpg", "trust-glassware.jpg", "trust-menu.jpg", "trust-mixologists.jpg"]) {
+  check(html.includes(`assets/images/${trustImage}`) && exists(`assets/images/${trustImage}`), `trust strip image exists: ${trustImage}`);
+}
 check(Boolean(config.logo?.mark) && exists(config.logo.mark), "official AJ's Bar mark exists");
 check(Boolean(config.logo?.full) && exists(config.logo.full), "official AJ's Bar full logo exists");
 check(html.includes("data-logo-mark") && html.includes("data-logo-full"), "logo assets are wired into the page");
