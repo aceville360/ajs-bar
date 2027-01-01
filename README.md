@@ -19,11 +19,12 @@ Preview captures of the current build are in [`preview/`](preview/).
 
 ## Live site
 
-- **Website:** <https://aceville360.github.io/ajs-bar/>
+- **Hostinger site:** <https://antiquewhite-cormorant-104433.hostingersite.com/> (temporary Hostinger domain)
+- **GitHub Pages mirror:** <https://aceville360.github.io/ajs-bar/>
 - **Repository:** <https://github.com/aceville360/ajs-bar>
-- **Hosting:** GitHub Pages, `main` branch root
+- **Hostinger deployment:** connected to GitHub account `aceville360`, repository `ajs-bar`, branch `main`, source directory `./`, root directory `public_html`; auto-deployment enabled from the Hostinger GIT page.
 
-GitHub Pages is static hosting. On that host the on-site quote form skips the unavailable `api/quote` route and presents its built-in WhatsApp handoff immediately; the bundled `/api/quote` inbox works when the site is served with `npm start`, or when you connect a compatible form function.
+Both hosts are static hosting. On those hosts the on-site quote form skips the unavailable `api/quote` route and presents its built-in WhatsApp handoff immediately; the bundled `/api/quote` inbox works when the site is served with `npm start`, or when you connect a compatible form function. When a custom domain is connected to Hostinger, update the canonical/Open Graph URLs in `index.html` and this section.
 
 ## What changed from the placeholder build
 
